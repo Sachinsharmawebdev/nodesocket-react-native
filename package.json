@@ -1,0 +1,23 @@
+{
+  "name": "nodesocket-react-native",
+  "version": "1.0.0",
+  "description": "React Native client for nodeSocket server",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.ts",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": ["react-native", "socket", "tcp", "nodesocket", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react-native-tcp-socket": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react-native": "^0.72.0"
+  }
+}
